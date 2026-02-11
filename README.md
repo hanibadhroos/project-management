@@ -17,7 +17,7 @@ Backend API for Project Management System built with Laravel 11 and Sanctum.
 ## Setup
 1. Clone the repository:
 ```bash
-git clone <repo-url>
+git clone https://github.com/hanibadhroos/project-management.git
 
 
 composer install
@@ -31,6 +31,7 @@ For testing:  php artisan migrate:fresh --env=testing
 php artisan test
 
 ---
+## API collection file is collection.json
 
 ### Seeded Data
 
